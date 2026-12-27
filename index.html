@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InboxClean — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+      color: #0f172a;
+      line-height: 1.65;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    .meta { color: #64748b; font-size: 14px; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — InboxClean</h1>
+  <p class="meta">Effective Date: December 27, 2026</p>
+
+  <p>
+    InboxClean ("the Extension") is a Chrome browser extension that helps users identify
+    newsletter and promotional emails in Gmail, unsubscribe from senders, and move unwanted
+    emails to Trash. We respect your privacy and are committed to transparent data practices.
+  </p>
+
+  <h2>1. Information We Access</h2>
+  <p>When you sign in with Google OAuth, InboxClean accesses your Gmail account solely using the permissions you approve:</p>
+  <ul>
+    <li><strong><code>gmail.modify</code>:</strong> Reads email metadata headers (<code>From</code>, <code>Subject</code>, <code>Date</code>, <code>List-Unsubscribe</code>, <code>List-Unsubscribe-Post</code>) and label IDs to group newsletter/promotional senders, and performs user-initiated actions (move to Trash, undo from Trash, mark as read, archive). <strong>InboxClean never reads email body contents.</strong></li>
+    <li><strong><code>gmail.settings.basic</code>:</strong> Used only when you explicitly click "Block future" to create a Gmail filter rule for that sender.</li>
+  </ul>
+
+  <h2>2. Local-Only Storage</h2>
+  <p>
+    All scanned sender metadata, preferences, kept-sender lists, and cleanup statistics are stored
+    <strong>locally in your browser</strong> using <code>chrome.storage.local</code>. InboxClean does
+    <strong>not</strong> send, upload, or store your Gmail data on any external server, and uses no AI,
+    no analytics, and no tracking cookies.
+  </p>
+
+  <h2>3. External Requests</h2>
+  <ul>
+    <li>Requests go directly from your browser to Google's Gmail API (<code>googleapis.com</code>).</li>
+    <li>Only when you explicitly click <strong>Unsubscribe</strong>, InboxClean may send a one-click RFC 8058 POST request directly to the sender's <code>List-Unsubscribe</code> URL or open that URL in a new tab.</li>
+    <li>If you purchase a subscription, payment processing is handled securely by our payment provider (e.g., Stripe / ExtensionPay). We never see or store your card details.</li>
+  </ul>
+
+  <h2>4. Google API Services User Data Policy (Limited Use)</h2>
+  <p>
+    InboxClean's use and transfer to any other app of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+      Google API Services User Data Policy
+    </a>,
+    including the Limited Use requirements. We do not sell, transfer, or use Google user data for advertising
+    or for training generalized AI/ML models.
+  </p>
+
+  <h2>5. Deleting Your Data &amp; Revoking Access</h2>
+  <p>
+    You can clear all locally stored scan data anytime using the <strong>Clear Cache</strong> button inside
+    InboxClean or by uninstalling the extension. You can revoke Gmail access anytime from your
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">
+      Google Account Permissions
+    </a> page.
+  </p>
+
+  <h2>6. Contact</h2>
+  <p>
+    For privacy questions or support, contact: <strong>prateek.upmanyu@gmail.com</strong>
+  </p>
+</body>
+</html>
